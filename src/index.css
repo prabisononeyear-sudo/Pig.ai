@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Georgia", "Fraunces", "Playfair Display", serif;
+    --font-sans: "Helvetica Neue", Helvetica, "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-hand: 'Caveat', 'Patrick Hand', cursive;
+  }
+
+  body {
+    background-color: #F5ECD9;
+    color: #2D2926;
+    font-family: var(--font-sans);
+    background-image: radial-gradient(#dfd4be 0.85px, transparent 0.85px);
+    background-size: 24px 24px;
+  }
+
+  h1, h2, h3, .serif, .font-serif-heading {
+    font-family: var(--font-serif);
+    letter-spacing: -0.025em;
+  }
+
+  .font-handwriting {
+    font-family: var(--font-hand);
+  }
+}
+
+/* Editorial Aesthetic Doodle Borders */
+.doodle-border {
+  border: 2px solid #2D2926;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.doodle-border-lg {
+  border: 2.5px solid #2D2926;
+  border-radius: 255px 25px 225px 25px / 25px 225px 25px 255px;
+}
+
+.doodle-border-sm {
+  border: 2px solid #2D2926;
+  border-radius: 125px 10px 115px 10px / 10px 115px 10px 125px;
+}
+
+/* Organic Editorial Pastel Blobs */
+.blob-mint {
+  background-color: #D1FAE5;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
+
+.blob-peach {
+  background-color: #FEE2E2;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.blob-yellow {
+  background-color: #FEF3C7;
+  border-radius: 50%;
+}
+
+.blob-lavender {
+  background-color: #EDE9FE;
+  border-radius: 55% 45% 65% 35% / 45% 55% 35% 65%;
+}
+
+/* Custom sketch & doodle strokes (#2D2926 Ink) */
+.sketch-border {
+  border: 2px solid #2D2926;
+}
+
+.sketch-border-thick {
+  border: 3px solid #2D2926;
+}
+
+.sketch-shadow-sm {
+  box-shadow: 2px 2px 0px #2D2926;
+}
+
+.sketch-shadow {
+  box-shadow: 4px 4px 0px #2D2926;
+}
+
+.sketch-shadow-lg {
+  box-shadow: 6px 6px 0px #2D2926;
+}
+
+.sketch-shadow-xl {
+  box-shadow: 8px 8px 0px #2D2926;
+}
+
+.sketch-card {
+  border: 2px solid #2D2926;
+  border-radius: 1.25rem;
+  box-shadow: 4px 4px 0px #2D2926;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px) rotate(0.85deg);
+  box-shadow: 6px 6px 0px #2D2926;
+}
+
+.sketch-card-interactive:hover {
+  transform: translate(-2px, -2px) rotate(0.5deg);
+  box-shadow: 6px 6px 0px #2D2926;
+}
+
+/* Coral Button - Signature Editorial CTA */
+.coral-btn, .sketch-btn-coral {
+  background-color: #F08080;
+  color: #FFFFFF;
+  border: 2px solid #2D2926;
+  font-weight: 700;
+  box-shadow: 4px 4px 0px #2D2926;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.coral-btn:hover, .sketch-btn-coral:hover {
+  background-color: #ea7575;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #2D2926;
+}
+
+.coral-btn:active, .sketch-btn-coral:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #2D2926;
+}
+
+.sketch-btn-secondary {
+  background-color: #FFFFFF;
+  color: #2D2926;
+  border: 2px solid #2D2926;
+  font-weight: 700;
+  box-shadow: 4px 4px 0px #2D2926;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sketch-btn-secondary:hover {
+  background-color: #FFF9F0;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #2D2926;
+}
+
+.sketch-btn-secondary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #2D2926;
+}
+
+/* Organic hand-drawn doodle blob animations */
+@keyframes doodleWiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-0.8deg); }
+  75% { transform: rotate(0.8deg); }
+}
+
+.animate-doodle-wiggle {
+  animation: doodleWiggle 4s ease-in-out infinite;
+}
+
+/* Notebook tape / polaroid tape effect */
+.sketch-tape {
+  position: absolute;
+  width: 70px;
+  height: 20px;
+  background-color: rgba(254, 240, 138, 0.8);
+  border: 1px dashed rgba(168, 162, 158, 0.7);
+  transform: rotate(-3deg);
+  z-index: 10;
+}
+

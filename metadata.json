@@ -1,0 +1,6 @@
+{
+  "name": "PIG.ai",
+  "description": "Mobile-first sketch-style landing page for PIG.ai, an AI agency helping small business owners grow 10x with AI video, automations, design, and prompt playbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
